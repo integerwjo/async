@@ -1,7 +1,6 @@
 # Asynchronous Runtime
 
-A minimal asynchronous runtime implemented in Rust, featuring a reactor-executor pattern using `mio` for non-blocking I/O.
-
+A minimal asynchronous runtime implemented in Rust, featuring a reactor-executor pattern using `mio` for non-blocking I/O
 ## Overview
 
 This project implements a simple async runtime from scratch.
